@@ -1,0 +1,8 @@
+{
+  "name": "InvestorTank",
+  "description": "A comprehensive investment platform connecting startups with investors, featuring secure deal flow, pitch presentations, and AI-driven insights.",
+  "requestFramePermissions": [
+    "camera",
+    "microphone"
+  ]
+}
